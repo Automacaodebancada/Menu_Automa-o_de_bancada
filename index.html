@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06152b">
+  <meta name="description" content="Acesse produtos, playlists e cursos de automação industrial.">
+  <title>Automação Industrial | Automação de Bancada</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 14px;
+      background: radial-gradient(ellipse at top, #123b69 0%, #071a33 48%, #020812 100%);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .menu {
+      position: relative;
+      width: min(100%, 560px);
+      line-height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 12px 38px rgba(0,0,0,.48);
+    }
+    .menu img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .menu a {
+      position: absolute;
+      left: 2.4%;
+      width: 95.2%;
+      display: block;
+      border-radius: 24px;
+      background: transparent;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .menu a:focus-visible {
+      outline: 4px solid #fff;
+      outline-offset: -5px;
+      background: rgba(255,255,255,.12);
+    }
+    /* Áreas de clique alinhadas aos sete botões da imagem. */
+    .produto  { top: 25.3%; height: 9.5%; }
+    .youtube  { top: 35.9%; height: 9.5%; }
+    .delta    { top: 46.4%; height: 9.4%; }
+    .fx3u     { top: 56.8%; height: 9.3%; }
+    .rs485    { top: 67.1%; height: 9.5%; }
+    .op320    { top: 77.5%; height: 9.4%; }
+    .novas    { top: 88.0%; height: 9.4%; }
+    @media (min-width: 700px) {
+      body { align-items: center; padding: 24px; }
+      .menu { width: min(100%, 560px); }
+    }
+  </style>
+</head>
+<body>
+  <main class="menu" aria-label="Menu de Automação Industrial">
+    <img src="menu.webp" alt="Automação Industrial: produtos, playlists e cursos de CLP, IHM e comunicação RS485">
+
+    <a class="produto" href="https://lista.mercadolivre.com.br/_CustId_115469621?item_id=MLB6415554182&amp;category_id=MLB459458&amp;seller_id=115469621&amp;client=recoview-selleritems&amp;recos_listing=true" target="_blank" rel="noopener noreferrer" aria-label="Produtos para Automação Industrial no Mercado Livre"></a>
+    <a class="youtube" href="https://www.youtube.com/@automacao_de_bancada/playlists" target="_blank" rel="noopener noreferrer" aria-label="Playlist de vídeos completos: Automação e Elétrica Industrial"></a>
+    <a class="delta" href="https://automacaodebancada.github.io/Programa-o-CLP-Delta-e-IHMs/" target="_blank" rel="noopener noreferrer" aria-label="Curso CLP Delta e IHMs"></a>
+    <a class="fx3u" href="https://automacaodebancada.github.io/Programacao-CLP-e-IHM-na-pratica-para-industria/" target="_blank" rel="noopener noreferrer" aria-label="Curso CLP FX3U e IHM Samkoon"></a>
+    <a class="rs485" href="https://automacaodebancada.github.io/Programa-o-clp-na-rede-rs485-modbus-com-IHMs-inversor/" target="_blank" rel="noopener noreferrer" aria-label="Curso Rede RS485 com CLP FX3U"></a>
+    <a class="op320" href="https://automacaodebancada.github.io/Programa-o-CLP-FX3U-e-IHM-OP320A/" target="_blank" rel="noopener noreferrer" aria-label="Curso CLP FX3U e IHM OP320"></a>
+    <a class="novas" href="https://www.youtube.com/playlist?list=PLCMEbqCWU0SI" target="_blank" rel="noopener noreferrer" aria-label="Playlist do YouTube: Novas Aulas, Curso CLP e IHM"></a>
+  </main>
+</body>
+</html>
